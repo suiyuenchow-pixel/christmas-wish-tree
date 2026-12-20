@@ -7,10 +7,10 @@
 ## 愿望的保存方式
 
 - 网站公开，所有打开链接的人都能读到他人的愿望。请勿填写姓名、联系方式等隐私信息。
-- GitHub Pages 负责托管网页。愿望由单独的云端服务保存，不会提交到 Git 仓库。
+- GitHub Pages 负责托管网页。愿望由 Supabase 数据库保存，不会提交到 Git 仓库。
 - 同一个浏览器通过随机标识排除自己的愿望。切换浏览器、清除站点数据后会被视为新访客。
 - 没有内置愿望。网络中断时，页面不会假装发送成功。
 
 ## 发布
 
-在仓库的 Settings → Pages 选择 main 分支的根目录。网页使用原生 JavaScript、WebGL 和 Canvas 2D，无需构建。复制到其他域名时，须另行配置允许该来源的云端接口。
+在仓库的 Settings → Pages 选择 main 分支的根目录。网页使用原生 JavaScript、WebGL 和 Canvas 2D，无需构建。独立部署时请配置自己的 Supabase 项目。前端使用公开的 Publishable key，严禁填入管理员密钥或数据库密码。
